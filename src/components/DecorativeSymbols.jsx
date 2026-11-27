@@ -207,89 +207,133 @@ export default function DecorativeSymbols() {
             <circle cx="154" cy="61" r="4" fill="#F63E02"></circle>
           </symbol>
           <symbol id="buddy-bunny" viewBox="0 0 220 250">
-            <ellipse
-              cx="80"
-              cy="47"
-              rx="19"
-              ry="45"
-              fill="#F63E02"
-              transform="rotate(-13 80 47)"
-            ></ellipse>
-            <ellipse
-              cx="135"
-              cy="44"
-              rx="19"
-              ry="43"
-              fill="#F63E02"
-              transform="rotate(9 135 44)"
-            ></ellipse>
-            <ellipse
-              cx="80"
-              cy="43"
-              rx="8"
-              ry="31"
-              fill="#FFD1A9"
-              transform="rotate(-13 80 43)"
-            ></ellipse>
-            <ellipse
-              cx="135"
-              cy="42"
-              rx="8"
-              ry="29"
-              fill="#FFD1A9"
-              transform="rotate(9 135 42)"
-            ></ellipse>
-            <path
-              d="m77 181-6 40q-22 1-24 13h48l7-44m24-9 6 40q22 1 24 13h-48l-7-44"
-              fill="#0C2151"
-            ></path>
-            <path
-              d="M63 144q-25 20-32 46m125-43q28-23 29-51"
-              stroke="#F63E02"
-              strokeWidth="17"
-              strokeLinecap="round"
-            ></path>
-            <path
-              d="m184 96-5-14m7 13 7-11"
-              stroke="#F63E02"
-              strokeWidth="9"
-              strokeLinecap="round"
-            ></path>
-            <rect
-              x="65"
-              y="126"
-              width="91"
-              height="82"
-              rx="34"
-              fill="#F63E02"
-            ></rect>
-            <rect x="73" y="151" width="75" height="47" rx="8" fill="#FFFDF5"></rect>
-            <path
-              d="M79 166h63m-63 16h63"
-              stroke="#EAAA1F"
-              strokeWidth="7"
-              strokeLinecap="round"
-            ></path>
-            <rect
-              x="48"
-              y="65"
-              width="123"
-              height="89"
-              rx="44"
-              fill="#F63E02"
-            ></rect>
-            <ellipse cx="86" cy="102" rx="5" ry="7" fill="#0C2151"></ellipse>
-            <ellipse cx="132" cy="102" rx="5" ry="7" fill="#0C2151"></ellipse>
-            <ellipse cx="110" cy="122" rx="24" ry="17" fill="#FFD1A9"></ellipse>
-            <path d="m103 114 7 9 8-9Z" fill="#0C2151"></path>
-            <path
-              d="M99 130q11 10 22 0"
-              stroke="#0C2151"
-              strokeWidth="3"
-              fill="none"
-              strokeLinecap="round"
-            ></path>
-          </symbol>
+  <ellipse
+    cx="80"
+    cy="47"
+    rx="19"
+    ry="45"
+    fill="#F63E02"
+    transform="rotate(-13 80 47)"
+  ></ellipse>
+
+  <ellipse
+    cx="135"
+    cy="44"
+    rx="19"
+    ry="43"
+    fill="#F63E02"
+    transform="rotate(9 135 44)"
+  ></ellipse>
+
+  <ellipse
+    cx="80"
+    cy="43"
+    rx="8"
+    ry="31"
+    fill="#FFD1A9"
+    transform="rotate(-13 80 43)"
+  ></ellipse>
+
+  <ellipse
+    cx="135"
+    cy="42"
+    rx="8"
+    ry="29"
+    fill="#FFD1A9"
+    transform="rotate(9 135 42)"
+  ></ellipse>
+
+  <path
+    d="M85 181l-5 40q-18 1-20 13h40l6-44M121 181l5 40q18 1 20 13h-40l-6-44"
+    fill="#0C2151"
+    transform="translate(8 0)"
+  ></path>
+
+  <path
+    d="M63 144q-25 20-32 46m125-43q28-23 29-51"
+    stroke="#F63E02"
+    strokeWidth="17"
+    strokeLinecap="round"
+  ></path>
+
+  <path
+    d="m184 96-5-14m7 13 7-11"
+    stroke="#F63E02"
+    strokeWidth="9"
+    strokeLinecap="round"
+  ></path>
+
+  <rect
+    x="65"
+    y="126"
+    width="91"
+    height="82"
+    rx="34"
+    fill="#F63E02"
+  ></rect>
+
+  <rect
+    x="73"
+    y="151"
+    width="75"
+    height="47"
+    rx="8"
+    fill="#FFFDF5"
+  ></rect>
+
+  <path
+    d="M79 166h63m-63 16h63"
+    stroke="#EAAA1F"
+    strokeWidth="7"
+    strokeLinecap="round"
+  ></path>
+
+  <rect
+    x="48"
+    y="65"
+    width="123"
+    height="89"
+    rx="44"
+    fill="#F63E02"
+  ></rect>
+
+  <ellipse
+    cx="86"
+    cy="102"
+    rx="5"
+    ry="7"
+    fill="#0C2151"
+  ></ellipse>
+
+  <ellipse
+    cx="132"
+    cy="102"
+    rx="5"
+    ry="7"
+    fill="#0C2151"
+  ></ellipse>
+
+  <ellipse
+    cx="110"
+    cy="122"
+    rx="24"
+    ry="17"
+    fill="#FFD1A9"
+  ></ellipse>
+
+  <path
+    d="m103 114 7 9 8-9Z"
+    fill="#0C2151"
+  ></path>
+
+  <path
+    d="M99 130q11 10 22 0"
+    stroke="#0C2151"
+    strokeWidth="3"
+    fill="none"
+    strokeLinecap="round"
+  ></path>
+</symbol>
           <symbol id="buddy-owl" viewBox="0 0 220 250">
             <path
               d="m87 210-5 23m44-23 6 23m-62 0h24m26 0h24"
