@@ -1,6 +1,8 @@
 export const contactLinks = {
   phone: "+92 348 0230807",
   phoneHref: "tel:+923480230807",
+  whatsappNumber: "+92 348 0230807",
+  whatsappTopbar: "https://wa.me/923480230807",
   email: "penandpageacademia@gmail.com",
   emailHref: "mailto:penandpageacademia@gmail.com",
   whatsapp:

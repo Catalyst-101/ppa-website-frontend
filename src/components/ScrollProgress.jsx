@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { useSchool } from "../context/SchoolContext.jsx";
 import { contactLinks } from "../data/contactLinks.js";
-import ContactIcon from "./ContactIcon.jsx";
+import { FaArrowUp, FaWhatsapp } from "react-icons/fa";
 export default function ScrollProgress() {
   const [progress, setProgress] = useState(0),
     [visible, setVisible] = useState(false);
@@ -47,10 +47,10 @@ export default function ScrollProgress() {
           window.scrollTo({ top: 0, behavior: motion ? "smooth" : "instant" });
         }}
       >
-        <ContactIcon name="arrowUp" />
+        <FaArrowUp aria-hidden="true" />
       </button>
       <a className="whatsapp-float" href={contactLinks.whatsapp} target="_blank" rel="noopener noreferrer" aria-label="Contact Pen & Page Academia on WhatsApp">
-        <ContactIcon name="whatsapp" />
+        <FaWhatsapp aria-hidden="true" />
       </a>
     </>
   );
