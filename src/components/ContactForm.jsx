@@ -18,8 +18,8 @@ export default function ContactForm() {
         <p className="eyebrow text-flame">A LITTLE NOTE GOES A LONG WAY</p>
         <h3>What’s on your mind?</h3>
         <p className="contact-note">
-          Demo form: preview a message. Nothing is emailed or submitted to a
-          school.
+          Write your message here, then copy it to send by email. This form
+          does not send automatically.
         </p>
         <form
           id="contact-form"
@@ -59,7 +59,7 @@ export default function ContactForm() {
                 type="email"
                 maxLength="160"
                 autoComplete="email"
-                placeholder="you@example.com"
+                placeholder="Email address"
                 value={fields.email}
                 onChange={(e) => {
                   e.target.setCustomValidity("");
@@ -123,7 +123,7 @@ export default function ContactForm() {
           <pre id="message-preview" className="message-preview">
             {draft}
           </pre>
-          <p className="contact-note">Preview only. No email has been sent.</p>
+          <p className="contact-note">Copy your message and email it to the school.</p>
           <div className="mt-5 flex flex-wrap gap-3">
             <button
               className="btn btn-honey"

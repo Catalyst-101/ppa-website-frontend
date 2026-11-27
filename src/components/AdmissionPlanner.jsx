@@ -21,7 +21,7 @@ export default function AdmissionPlanner() {
   return (
     <>
       <div className="planner-shell">
-        <p className="mini-label mb-5">Demo planner · no application is sent</p>
+        <p className="mini-label mb-5">Personal checklist · no application is sent</p>
         <div className="planner-progress" aria-hidden="true">
           <span className={step >= 0 ? "active" : undefined}></span>
           <span className={step >= 1 ? "active" : undefined}></span>
@@ -72,9 +72,10 @@ export default function AdmissionPlanner() {
                 onChange={(e) => update("stage", e.target.value)}
               >
                 <option value="">Choose a stage</option>
-                <option>Early years · Ages 2–6</option>
-                <option>Primary · Grades 1–5</option>
-                <option>Secondary · Grades 6–10</option>
+                <option>Pre School</option>
+                <option>Primary · Grades 1–6</option>
+                <option>Middle · Grades 7–8</option>
+                <option>High School · Grades 9–10</option>
                 <option>I’d like some guidance</option>
               </select>
             </div>
@@ -100,8 +101,8 @@ export default function AdmissionPlanner() {
           <div className="planner-step" data-step="1" hidden={step !== 1}>
             <h3>A few things to discuss.</h3>
             <p className="mt-3 text-base text-navy/70">
-              Tick what you have ready. These are sample conversation prompts;
-              they are not confirmed admission requirements.
+              Use these prompts to prepare for a conversation with the school.
+              Our admissions team can confirm which documents are required.
             </p>
             <label className="checklist-label">
               <input
@@ -183,7 +184,7 @@ export default function AdmissionPlanner() {
               ))}
             </dl>
             <p className="planner-note">
-              This is your personal sample checklist. Saving keeps it on this
+              This is your personal checklist. Saving keeps it on this
               device only and does not apply for a place.
             </p>
           </div>
@@ -245,7 +246,7 @@ export default function AdmissionPlanner() {
             data-visit=""
             onClick={() => openVisit()}
           >
-            Make a sample visit plan
+            Save visit preferences
           </button>
         </div>
         <p className="planner-note">

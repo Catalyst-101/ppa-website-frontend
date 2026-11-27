@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import { useSchool } from "../context/SchoolContext.jsx";
 import Gallery from "../components/Gallery.jsx";
 import DayTimeline from "../components/DayTimeline.jsx";
-import AccreditationStrip from "../components/AccreditationStrip.jsx";
 import CountUp from "../components/CountUp.jsx";
 import NewsCard from "../components/NewsCard.jsx";
 import { homeNewsCards } from "../data/newsCards.js";
@@ -113,7 +112,6 @@ export default function HomePage() {
         <div className="hero-cloud" aria-hidden="true" />
       </section>
 
-      <AccreditationStrip />
       <section
         className="stats-section"
         aria-label="School statistics"
@@ -127,7 +125,7 @@ export default function HomePage() {
               <svg className="stat-spark sway" aria-hidden="true">
                 <use href="#spark"></use>
               </svg>
-              <CountUp value={1200} suffix="+" />
+              <CountUp value={1500} suffix="+" />
               <span className="stat-label">Active students</span>
             </div>
             <div className="stat-block">
@@ -141,14 +139,14 @@ export default function HomePage() {
               <svg className="stat-spark sway" aria-hidden="true">
                 <use href="#spark"></use>
               </svg>
-              <CountUp value={98} suffix="%" />
+              <CountUp value={100} suffix="%" />
               <span className="stat-label">Board pass rate</span>
             </div>
             <div className="stat-block">
               <svg className="stat-spark sway" aria-hidden="true">
                 <use href="#spark"></use>
               </svg>
-              <CountUp value={25} suffix="+" />
+              <CountUp value={15} suffix="+" />
               <span className="stat-label">Years of excellence</span>
             </div>
           </div>
@@ -439,27 +437,25 @@ export default function HomePage() {
             <details>
               <summary>Which program would suit my child?</summary>
               <p>
-                Our sample structure includes early years for ages 2–6, primary
-                for Grades 1–5, and secondary for Grades 6–10. These are sample
-                programs; the right fit also depends on a child’s interests and
-                readiness.
+                We offer Pre School, Primary (Grades 1–6), Middle (Grades 7–8),
+                and High School (Grades 9–10). Contact us if you would like to
+                discuss the right stage for your child.
               </p>
             </details>
             <details>
               <summary>Can we have a look around first?</summary>
               <p>
-                Of course. Use “Plan a visit” to explore the visit-planning
-                form. This is a website concept, so the form saves a sample plan
-                on your device and does not book an actual appointment.
+                You can contact the school to arrange a visit. The “Plan a visit”
+                form helps you save your preferred day and questions on this
+                device; it does not book an appointment.
               </p>
             </details>
             <details>
               <summary>What should we bring for a happy day?</summary>
               <p>
-                Comfortable clothes for active play, a labelled water bottle, a
-                spare outfit, and a sun hat are a useful starting point. A real
-                school would share its own full list, including food and allergy
-                guidance.
+                A labelled water bottle and comfortable clothes are useful for
+                an active day. Please contact the school for any class-specific
+                requirements or food and allergy guidance.
               </p>
             </details>
           </div>
@@ -486,9 +482,6 @@ export default function HomePage() {
               <NewsCard key={story.id} story={story} />
             ))}
           </div>
-          <p className="mt-5 text-sm text-navy/60">
-            Sample editorial content and dates.
-          </p>
         </div>
       </section>
       <section className="pt-10 pb-20 md:pt-14 md:pb-24">

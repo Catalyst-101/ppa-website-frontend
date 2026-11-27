@@ -32,7 +32,7 @@ export default function AboutPage() {
             <img
               className="page-hero-photo"
               src="/assets/classroom.jpg"
-              alt="Illustrative school moment: learning and growing together"
+              alt="Children learning together in a classroom"
               width="425"
               height="350"
               fetchpriority="high"
@@ -74,9 +74,9 @@ export default function AboutPage() {
               Grounded hearts.
             </h2>
             <p className="section-intro">
-              We imagine a school where a child’s questions matter as much as
-              their answers. Where learning feels like opening a door, and there
-              is always someone kind on the other side.
+              At Pen &amp; Page Academia, children’s questions matter as much
+              as their answers. Learning opens doors when caring teachers make
+              room for curiosity and discovery.
             </p>
             <p className="mt-5 text-base text-navy/70">
               From first friendships to bigger ambitions, the Pen &amp; Page
@@ -161,7 +161,7 @@ export default function AboutPage() {
             <blockquote>
               “A happy childhood and a bright future should grow together.”
             </blockquote>
-            <p>THE WONDERNEST GUIDING IDEA</p>
+            <p>OUR GUIDING IDEA</p>
             <svg className="icon" aria-hidden="true">
               <use href="#flower"></use>
             </svg>
@@ -176,7 +176,7 @@ export default function AboutPage() {
             </p>
             <h2 className="section-title">Care at every chapter.</h2>
             <p className="section-intro mx-auto">
-              Meet the kinds of learning teams that make up our school concept.
+              Our educators support children through each stage of learning.
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-3">

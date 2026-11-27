@@ -31,7 +31,7 @@ export default function AcademicsPage() {
             <img
               className="page-hero-photo"
               src="/assets/learning.jpg"
-              alt="Illustrative school moment: learning and growing together"
+              alt="Child working on a learning activity"
               width="425"
               height="350"
               fetchpriority="high"
@@ -60,15 +60,11 @@ export default function AcademicsPage() {
               Ever-growing horizons.
             </h2>
             <p className="section-intro mx-auto">
-              Explore the sample learning stages. Each chapter builds
+              Explore our learning stages. Each chapter builds
               confidence, connection, and the joy of finding things out.
             </p>
           </div>
           <AcademicStages />
-          <p className="mt-8 text-center text-sm text-navy/60">
-            Illustrative curriculum structure. Board affiliation, subjects, and
-            examination pathways must be confirmed by the school.
-          </p>
         </div>
       </section>
       <section className="school-section soft-section">

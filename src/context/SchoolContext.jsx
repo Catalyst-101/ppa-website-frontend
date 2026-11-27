@@ -8,15 +8,7 @@ import {
   useState,
 } from "react";
 const SchoolContext = createContext(null);
-function readMotion() {
-  try {
-    return localStorage.getItem("pen-page.motion");
-  } catch {
-    return null;
-  }
-}
 export function SchoolProvider({ children }) {
-  const [preference, setPreference] = useState(readMotion);
   const [reduced, setReduced] = useState(
     () => window.matchMedia("(prefers-reduced-motion: reduce)").matches,
   );
@@ -25,7 +17,7 @@ export function SchoolProvider({ children }) {
   const opener = useRef(null),
     timers = useRef(new Set()),
     sequence = useRef(0);
-  const motion = !reduced && preference !== "off";
+  const motion = !reduced;
   useEffect(() => {
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
     const update = () => setReduced(media.matches);
@@ -40,17 +32,6 @@ export function SchoolProvider({ children }) {
     () => () => {
       timers.current.forEach(clearTimeout);
     },
-    [],
-  );
-  const toggleMotion = useCallback(
-    () =>
-      setPreference((value) => {
-        const next = value === "off" ? "on" : "off";
-        try {
-          localStorage.setItem("pen-page.motion", next);
-        } catch {}
-        return next;
-      }),
     [],
   );
   const show = useCallback((value) => {
@@ -114,7 +95,6 @@ export function SchoolProvider({ children }) {
   const value = useMemo(
     () => ({
       motion,
-      toggleMotion,
       modal,
       closeModal,
       openVisit,
@@ -125,7 +105,6 @@ export function SchoolProvider({ children }) {
     }),
     [
       motion,
-      toggleMotion,
       modal,
       closeModal,
       openVisit,

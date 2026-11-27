@@ -1,6 +1,6 @@
 # Asset credits
 
-Photographs were sourced from Unsplash image delivery URLs. These images are illustrative stock photography for the school concept.
+Photographs were sourced from Unsplash image delivery URLs. They are stock photography used across the site.
 
 | Local file | Original image |
 | --- | --- |
@@ -13,6 +13,6 @@ Photographs were sourced from Unsplash image delivery URLs. These images are ill
 
 Fonts: Fredoka and Nunito Sans, obtained through Google Fonts. Their SIL Open Font License notices are included in `licenses/`.
 
-Palette: supplied by the user. School name, text, layout, and decorative SVG illustrations: created for this design concept.
+Palette: supplied by the user. Decorative SVG illustrations were created for the site.
 
 School emblem: supplied by the user as `pen_page_academia_no_text(1).svg`; included unchanged as `public/assets/pen-page-academia-logo.svg`.

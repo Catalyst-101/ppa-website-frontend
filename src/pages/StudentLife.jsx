@@ -33,7 +33,7 @@ export default function StudentLifePage() {
             <img
               className="page-hero-photo"
               src="/assets/outdoors.jpg"
-              alt="Illustrative school moment: learning and growing together"
+              alt="Children exploring outdoors"
               width="425"
               height="350"
               fetchpriority="high"
@@ -64,15 +64,15 @@ export default function StudentLifePage() {
               </h2>
             </div>
             <p className="max-w-sm text-base text-navy/70">
-              A sample collection of experiences to inspire a rich and joyful
-              school life.
+              Creative work, outdoor discovery, and shared activities help
+              children find new interests and build lasting connections.
             </p>
           </div>
           <div className="activity-grid">
             <article className="activity-card reveal">
               <img
                 src="/assets/artist.jpg"
-                alt="Illustrative student activity: A little colour. A big idea."
+                alt="Child exploring art and colour"
                 width="370"
                 height="225"
                 loading="lazy"
@@ -89,7 +89,7 @@ export default function StudentLifePage() {
             <article className="activity-card reveal">
               <img
                 src="/assets/outdoors.jpg"
-                alt="Illustrative student activity: Fresh air. Fresh discoveries."
+                alt="Children exploring outdoors"
                 width="370"
                 height="225"
                 loading="lazy"
@@ -106,7 +106,7 @@ export default function StudentLifePage() {
             <article className="activity-card reveal">
               <img
                 src="/assets/friends.jpg"
-                alt="Illustrative student activity: Better, together."
+                alt="Children working together"
                 width="370"
                 height="225"
                 loading="lazy"

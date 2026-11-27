@@ -1,34 +1,37 @@
 import { useState } from "react";
 import { newsCards } from "../data/newsCards.js";
 import NewsCard from "./NewsCard.jsx";
+
 const filters = [
-  ["all", "All stories"],
-  ["school", "School news"],
-  ["events", "Events"],
-  ["learning", "Learning"],
+  ["all", "All channels"],
+  ["facebook", "Facebook"],
+  ["instagram", "Instagram"],
+  ["tiktok", "TikTok"],
 ];
+
 export default function NewsBrowser() {
-  const [category, setCategory] = useState("all"),
-    [query, setQuery] = useState("");
-  const matches = (story) =>
-    (category === "all" || category === story.filter) &&
-    `${story.title} ${story.description} ${story.category} ${story.date}`
+  const [category, setCategory] = useState("all");
+  const [query, setQuery] = useState("");
+  const matches = (card) =>
+    (category === "all" || category === card.filter) &&
+    `${card.title} ${card.description} ${card.category}`
       .toLowerCase()
       .includes(query.trim().toLowerCase());
   const count = newsCards.filter(matches).length;
+
   function clear() {
     setQuery("");
     setCategory("all");
   }
+
   return (
     <>
       <div className="news-toolbar">
-        <div className="news-filters" role="group" aria-label="Filter news">
+        <div className="news-filters" role="group" aria-label="Filter channels">
           {filters.map(([key, label]) => (
             <button
               className="news-filter"
               key={key}
-              data-newsfilter={key}
               aria-pressed={category === key}
               onClick={() => setCategory(key)}
             >
@@ -38,32 +41,32 @@ export default function NewsBrowser() {
         </div>
         <div className="news-search">
           <label className="sr-only" htmlFor="news-search">
-            Search stories
+            Search channels
           </label>
           <input
             className="form-field"
             type="search"
             id="news-search"
-            placeholder="Find a little story…"
+            placeholder="Search channels"
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={(event) => setQuery(event.target.value)}
           />
         </div>
       </div>
       <div className="news-grid" id="news-grid">
-        {newsCards.map((story) => (
-          <NewsCard key={story.id} story={story} hidden={!matches(story)} />
+        {newsCards.map((card) => (
+          <NewsCard key={card.id} story={card} hidden={!matches(card)} />
         ))}
       </div>
-      <div id="news-empty" className="news-empty" hidden={count !== 0}>
-        <h3>No little stories found.</h3>
-        <p>Try another word or explore all our sample stories.</p>
-        <button id="news-clear" className="btn btn-honey" onClick={clear}>
-          Show all stories
+      <div className="news-empty" hidden={count !== 0}>
+        <h3>No channels found.</h3>
+        <p>Try another search or view all platforms.</p>
+        <button className="btn btn-honey" onClick={clear}>
+          Show all channels
         </button>
       </div>
-      <p id="news-count" className="news-result-count" role="status">
-        Showing {count} of 6 sample stories.
+      <p className="news-result-count" role="status">
+        Showing {count} of {newsCards.length} channels.
       </p>
     </>
   );

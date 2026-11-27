@@ -29,7 +29,7 @@ export default function AdmissionsPage() {
             <img
               className="page-hero-photo"
               src="/assets/artist.jpg"
-              alt="Illustrative school moment: learning and growing together"
+              alt="Child exploring art and colour"
               width="425"
               height="350"
               fetchpriority="high"
@@ -92,10 +92,6 @@ export default function AdmissionsPage() {
               </p>
             </article>
           </div>
-          <p className="mt-7 text-sm text-navy/60">
-            Illustrative admissions journey. Actual eligibility, dates, fees,
-            and requirements will be supplied by the school.
-          </p>
         </div>
       </section>
       <section id="admission-planner" className="school-section soft-section">
@@ -108,8 +104,8 @@ export default function AdmissionsPage() {
               <span className="text-flame">little checklist.</span>
             </h2>
             <p className="section-intro">
-              Choose a learning stage and gather the questions you want to ask.
-              This sample planner helps you get ready.
+              Choose a learning stage and gather the questions you want to ask
+              before speaking with our admissions team.
             </p>
             <div className="note-box mt-7">
               <h3>Good things to ask</h3>
@@ -136,25 +132,23 @@ export default function AdmissionsPage() {
               goes a long way.
             </h2>
             <p className="section-intro">
-              The practical details can be added here when your school’s
-              information is ready.
+              Here are a few useful answers as you prepare to get in touch.
             </p>
           </div>
           <div className="faq">
             <details open>
               <summary>Which ages and stages are shown?</summary>
               <p>
-                The sample structure includes early years for ages 2–6, primary
-                for Grades 1–5, and secondary for Grades 6–10. A real school
-                should confirm its entry ages, curriculum, and available places.
+                Pen &amp; Page Academia offers Pre School, Primary (Grades
+                1–6), Middle (Grades 7–8), and High School (Grades 9–10).
+                Contact the school to discuss entry and availability.
               </p>
             </details>
             <details>
               <summary>Where can I find the fees and dates?</summary>
               <p>
-                Confirmed fees, term dates, scholarships, and deadlines have not
-                been provided for this concept. The contact page has space for
-                the school’s actual contact details and a demo message form.
+                Please contact the school directly for current fees, term
+                dates, and admissions deadlines.
               </p>
             </details>
             <details>
@@ -168,9 +162,8 @@ export default function AdmissionsPage() {
             <details>
               <summary>Can we visit before deciding?</summary>
               <p>
-                The sample visit planner lets you explore that flow. Once
-                connected to a real booking service, it can become the starting
-                point for a campus visit.
+                Yes. Contact the school to arrange a visit. You can also use
+                the visit planner to save your preferred day before you call.
               </p>
             </details>
           </div>

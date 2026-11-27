@@ -26,13 +26,13 @@ export default function DayTimeline() {
               </span>
             </h2>
             <p className="my-6 max-w-sm text-base text-navy/70">
-              A peek at how a Pen &amp; Page Academia day could unfold. Tap a
-              moment to step inside.
+              Discover the moments that make learning active and engaging.
+              Choose a moment to explore.
             </p>
             <div
               className="space-y-3"
               role="tablist"
-              aria-label="Sample school day"
+              aria-label="Learning moments"
               aria-orientation="vertical"
             >
               <button
@@ -47,7 +47,7 @@ export default function DayTimeline() {
                 ref={(el) => (refs.current[0] = el)}
                 onKeyDown={(e) => onTabKey(e, 0)}
               >
-                <span className="w-12 text-sm font-extrabold">09:00</span>
+                <span className="w-12 text-sm font-extrabold">START</span>
                 <span className="font-display text-xl">
                   Hello, happy morning!
                 </span>
@@ -67,7 +67,7 @@ export default function DayTimeline() {
                 ref={(el) => (refs.current[1] = el)}
                 onKeyDown={(e) => onTabKey(e, 1)}
               >
-                <span className="w-12 text-sm font-extrabold">10:00</span>
+                <span className="w-12 text-sm font-extrabold">MAKE</span>
                 <span className="font-display text-xl">
                   Let’s make a little magic
                 </span>
@@ -87,7 +87,7 @@ export default function DayTimeline() {
                 ref={(el) => (refs.current[2] = el)}
                 onKeyDown={(e) => onTabKey(e, 2)}
               >
-                <span className="w-12 text-sm font-extrabold">11:00</span>
+                <span className="w-12 text-sm font-extrabold">MOVE</span>
                 <span className="font-display text-xl">
                   Big world, little explorers
                 </span>

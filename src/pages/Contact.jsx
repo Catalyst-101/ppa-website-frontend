@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { useSchool } from "../context/SchoolContext.jsx";
 import ContactForm from "../components/ContactForm.jsx";
+import { contactLinks } from "../data/contactLinks.js";
 
 export default function ContactPage() {
   const { openVisit, openProgram, openStory } = useSchool();
@@ -33,7 +34,7 @@ export default function ContactPage() {
             <img
               className="page-hero-photo"
               src="/assets/hero.jpg"
-              alt="Illustrative school moment: learning and growing together"
+              alt="Child playing outdoors"
               width="425"
               height="350"
               fetchpriority="high"
@@ -62,8 +63,8 @@ export default function ContactPage() {
               closer.
             </h2>
             <p className="section-intro">
-              There’s space for the practical details here when your school is
-              ready to share them.
+              We would be glad to hear from you. Reach us by phone, email, or
+              WhatsApp, or find us in University Town.
             </p>
             <div className="contact-card">
               <svg className="icon" aria-hidden="true">
@@ -72,9 +73,7 @@ export default function ContactPage() {
               <div>
                 <h3>Find our school</h3>
                 <p>
-                  School address to be added.
-                  <br />
-                  City and campus directions to be confirmed.
+                  Rehman Baba Street, University Town, Peshawar
                 </p>
               </div>
             </div>
@@ -85,9 +84,9 @@ export default function ContactPage() {
               <div>
                 <h3>A friendly conversation</h3>
                 <p>
-                  School phone and email to be added.
+                  <a href={contactLinks.phoneHref}>{contactLinks.phone}</a>
                   <br />
-                  Office hours to be confirmed.
+                  <a href={contactLinks.emailHref}>{contactLinks.email}</a>
                 </p>
               </div>
             </div>
@@ -98,8 +97,8 @@ export default function ContactPage() {
               <div>
                 <h3>Admissions enquiries</h3>
                 <p>
-                  Explore the sample admissions guide and prepare your
-                  first-visit questions.
+                  Explore our admissions guide and prepare your first-visit
+                  questions.
                 </p>
                 <Link className="text-link mt-3" to="/admissions.html">
                   Visit the admissions page
@@ -110,7 +109,7 @@ export default function ContactPage() {
               className="campus-art"
               viewBox="0 0 500 280"
               role="img"
-              aria-label="Illustrative school campus drawing, not a real map"
+              aria-label="Decorative illustration of a school building"
             >
               <rect width="500" height="280" fill="#EAEFF6"></rect>
               <circle cx="415" cy="48" r="25" fill="#EAAA1F"></circle>
@@ -164,9 +163,6 @@ export default function ContactPage() {
                 strokeWidth="2"
               ></path>
             </svg>
-            <p className="contact-aside-label">
-              Illustrative campus drawing · real location to be added
-            </p>
           </div>
           <ContactForm />
         </div>
@@ -189,7 +185,7 @@ export default function ContactPage() {
               to="/admissions.html"
             >
               <h3>The first chapter</h3>
-              <p>Explore the admissions journey and make a sample checklist.</p>
+              <p>Explore admissions and make a checklist for your questions.</p>
               <span className="text-link mt-5">Explore admissions</span>
             </Link>
             <Link
@@ -198,7 +194,7 @@ export default function ContactPage() {
             >
               <h3>The learning journey</h3>
               <p>
-                Discover the sample early years, primary, and secondary stages.
+                Discover our Pre School, Primary, Middle, and High School stages.
               </p>
               <span className="text-link mt-5">Explore academics</span>
             </Link>

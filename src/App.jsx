@@ -40,7 +40,7 @@ export default function App() {
     const description = document.querySelector('meta[name="description"]');
     description?.setAttribute(
       "content",
-      `${title} at ${schoolName}. A playful school website for curious minds, kind hearts, and big little adventures.`,
+      `${title} at ${schoolName}. Explore academics, admissions, student life, and school updates.`,
     );
     const frame = requestAnimationFrame(() => {
       if (location.hash) {

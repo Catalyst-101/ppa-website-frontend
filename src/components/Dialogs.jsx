@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useSchool } from "../context/SchoolContext.jsx";
 import { programs } from "../data/programs.js";
-import { stories } from "../data/stories.js";
 function Icon({ name, className = "icon" }) {
   return (
     <svg className={className} aria-hidden="true">
@@ -162,8 +161,8 @@ function VisitPlanner({ program = "" }) {
           Make a little plan for your first visit.
         </p>
         <p className="mt-3 rounded-xl bg-honey/15 p-3 text-sm text-navy/80">
-          Demo planner: your details stay in this browser. This does not book or
-          send an appointment.
+          Your visit preferences stay on this device. Contact the school to
+          arrange an appointment.
         </p>
         <form id="visit-form" onSubmit={save} hidden={Boolean(plan)}>
           <label className="field-label" htmlFor="parent-name">
@@ -197,11 +196,10 @@ function VisitPlanner({ program = "" }) {
               onChange={(e) => update("program", e.target.value)}
             >
               <option value="">Choose a program</option>
-              <option value="sprouts">Early years · Ages 2–6</option>
-              <option value="explorers">Brave Explorers · 3–4 years</option>
-              <option value="grow">Ready, Set, Grow! · 4–6 years</option>
-              <option value="primary">Primary · Grades 1–5</option>
-              <option value="secondary">Secondary · Grades 6–10</option>
+              <option value="preschool">Pre School</option>
+              <option value="primary">Primary · Grades 1–6</option>
+              <option value="middle">Middle · Grades 7–8</option>
+              <option value="high">High School · Grades 9–10</option>
               <option value="unsure">Let’s explore the options</option>
             </select>
           </div>
@@ -226,7 +224,7 @@ function VisitPlanner({ program = "" }) {
             }}
           />
           <button className="btn btn-flame mt-6 w-full" type="submit">
-            Save my sample visit plan
+            Save my visit preferences
           </button>
         </form>
         {plan && (
@@ -236,7 +234,7 @@ function VisitPlanner({ program = "" }) {
             </div>
             <h3 className="text-2xl">Your little plan is ready.</h3>
             <p id="plan-summary" className="mt-3 text-base text-navy/75">
-              {plan.parentName}, your sample visit is planned for {dateText}.
+              {plan.parentName}, you selected {dateText} as your preferred day.
               Program: {programs[plan.program]?.title || "Explore the options"}.
             </p>
             <p id="plan-storage-status" className="mt-4 text-sm text-navy/65">
@@ -284,20 +282,6 @@ function ProgramDialog({ id }) {
         <p id="program-description" className="mt-4 text-base text-navy/75">
           {program.description}
         </p>
-        <h3 className="mb-4 mt-7 text-xl">A few little discoveries</h3>
-        <ul id="program-features" className="space-y-3 text-base">
-          {program.features.map((feature) => (
-            <li key={feature} className="flex items-start gap-3">
-              <span className="font-extrabold text-flame" aria-hidden="true">
-                ✓
-              </span>
-              <span>{feature}</span>
-            </li>
-          ))}
-        </ul>
-        <p className="mt-6 text-sm text-navy/60">
-          Illustrative program details for this school website concept.
-        </p>
         <button
           id="program-visit"
           className="btn btn-flame mt-6 w-full"
@@ -305,41 +289,6 @@ function ProgramDialog({ id }) {
         >
           Plan a little visit
         </button>
-      </div>
-    </DialogShell>
-  );
-}
-function StoryDialog({ id }) {
-  const story = stories[id];
-  if (!story) return null;
-  return (
-    <DialogShell
-      id="story-dialog"
-      className="modal story-modal"
-      labelledBy="story-title"
-      closeLabel="Close story"
-    >
-      <img
-        id="story-image"
-        alt={`Illustrative photo for ${story.title}`}
-        className="story-cover"
-        src={`/assets/${story.image}.jpg`}
-      />
-      <div className="p-7 sm:p-10">
-        <p id="story-meta" className="eyebrow text-flame">
-          {story.meta}
-        </p>
-        <h2 id="story-title" className="text-4xl">
-          {story.title}
-        </h2>
-        <div id="story-body" className="story-body">
-          {story.paragraphs.map((paragraph) => (
-            <p key={paragraph}>{paragraph}</p>
-          ))}
-        </div>
-        <p className="mt-6 text-sm text-navy/60">
-          Sample editorial content for this school website concept.
-        </p>
       </div>
     </DialogShell>
   );
@@ -370,8 +319,6 @@ export default function Dialogs() {
     return (
       <ProgramDialog key={`program-${modal.program}`} id={modal.program} />
     );
-  if (modal.type === "story")
-    return <StoryDialog key={`story-${modal.story}`} id={modal.story} />;
   if (modal.type === "photo")
     return <PhotoDialog key={modal.photo.src} photo={modal.photo} />;
   return null;

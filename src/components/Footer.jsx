@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { useSchool } from "../context/SchoolContext.jsx";
 import SunnyMascot from "./SunnyMascot.jsx";
 export default function Footer() {
-  const { openVisit, motion, toggleMotion } = useSchool();
+  const { openVisit } = useSchool();
   return (
     <>
       <footer className="overflow-hidden bg-navy pb-7 pt-12 text-paper">
@@ -72,14 +72,6 @@ export default function Footer() {
                 <Link className="hover:text-honey" to="/contact.html">
                   Contact us
                 </Link>
-                <button
-                  id="motion-toggle"
-                  className="motion-toggle"
-                  aria-pressed={!motion}
-                  onClick={toggleMotion}
-                >
-                  {motion ? "Pause animations" : "Play animations"}
-                </button>
               </div>
             </div>
           </div>
@@ -93,10 +85,6 @@ export default function Footer() {
             <p>
               © <span id="year">{new Date().getFullYear()}</span> Pen &amp;
               Page Academia. A happy place to grow.
-            </p>
-            <p>
-              Website concept · Illustrative school content &amp; sample
-              programs
             </p>
           </div>
         </div>

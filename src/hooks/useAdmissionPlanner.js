@@ -1,9 +1,10 @@
 import { useRef, useState } from "react";
 const blank = { guardian: "", stage: "", term: "", documents: [] };
 const stages = [
-  "Early years · Ages 2–6",
-  "Primary · Grades 1–5",
-  "Secondary · Grades 6–10",
+  "Pre School",
+  "Primary · Grades 1–6",
+  "Middle · Grades 7–8",
+  "High School · Grades 9–10",
   "I’d like some guidance",
 ];
 const terms = [

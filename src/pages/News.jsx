@@ -1,9 +1,8 @@
 import { Link } from "react-router-dom";
-import { useSchool } from "../context/SchoolContext.jsx";
 import NewsBrowser from "../components/NewsBrowser.jsx";
+import { contactLinks } from "../data/contactLinks.js";
 
 export default function NewsPage() {
-  const { openVisit, openProgram, openStory } = useSchool();
   return (
     <>
       <section className="page-hero">
@@ -31,7 +30,7 @@ export default function NewsPage() {
             <img
               className="page-hero-photo"
               src="/assets/friends.jpg"
-              alt="Illustrative school moment: learning and growing together"
+              alt="Children learning together"
               width="425"
               height="350"
               fetchpriority="high"
@@ -55,17 +54,14 @@ export default function NewsPage() {
           <div className="section-heading-row reveal">
             <div>
               <p className="eyebrow text-flame">
-                FROM THE WONDERNEST SCRAPBOOK
+                STAY CONNECTED
               </p>
               <h2 className="section-title">
-                Little stories.
+                School updates.
                 <br />
-                Big smiles.
+                Shared with you.
               </h2>
             </div>
-            <span className="mini-label">
-              Sample stories &amp; illustrative dates
-            </span>
           </div>
           <article className="featured-story reveal">
             <img
@@ -77,25 +73,25 @@ export default function NewsPage() {
             />
             <div className="featured-story-copy">
               <div className="news-meta">
-                <span className="news-category">FEATURED STORY</span>
-                <span>20 Nov 2026</span>
+                <span className="news-category">PEN &amp; PAGE ACADEMIA</span>
               </div>
               <h3>
-                Small acts.
+                Stay close to
                 <br />
-                Really big kindness.
+                our school community.
               </h3>
               <p>
-                Sometimes, the smallest thing we do can leave the biggest smile.
-                A little story about caring, connecting, and being a good
-                friend.
+                For current announcements and school moments, visit our official
+                social media pages or contact us directly.
               </p>
-              <button
-                data-story="kindness"
-                onClick={() => openStory("kindness")}
+              <a
+                className="mt-6 self-start border-b-2 border-honey pb-1 font-black"
+                href={contactLinks.socials[0].href}
+                target="_blank"
+                rel="noopener noreferrer"
               >
-                Read the sample story
-              </button>
+                Visit Facebook
+              </a>
             </div>
           </article>
           <NewsBrowser />

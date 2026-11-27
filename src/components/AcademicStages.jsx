@@ -65,13 +65,13 @@ export default function AcademicStages() {
         <img
           className="academic-photo"
           src="/assets/artist.jpg"
-          alt="Illustrative early learning activity"
+          alt="Child exploring art and colour"
           width="550"
           height="410"
           loading="lazy"
         />
         <div>
-          <span className="chip bg-honey/20 mb-5">AGES 2–6</span>
+          <span className="chip bg-honey/20 mb-5">PRE SCHOOL</span>
           <h3>
             A happy start.
             <br />A lifetime of curiosity.
@@ -125,13 +125,13 @@ export default function AcademicStages() {
         <img
           className="academic-photo"
           src="/assets/classroom.jpg"
-          alt="Illustrative primary learning activity"
+          alt="Children learning in a classroom"
           width="550"
           height="410"
           loading="lazy"
         />
         <div>
-          <span className="chip bg-honey/20 mb-5">GRADES 1–5</span>
+          <span className="chip bg-honey/20 mb-5">GRADES 1–6</span>
           <h3>
             Big questions.
             <br />
@@ -187,13 +187,13 @@ export default function AcademicStages() {
         <img
           className="academic-photo"
           src="/assets/learning.jpg"
-          alt="Illustrative secondary learning activity"
+          alt="Student working on a learning activity"
           width="550"
           height="410"
           loading="lazy"
         />
         <div>
-          <span className="chip bg-honey/20 mb-5">GRADES 6–10</span>
+          <span className="chip bg-honey/20 mb-5">GRADES 7–10</span>
           <h3>
             Deeper thinking.
             <br />
