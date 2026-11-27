@@ -6,6 +6,7 @@ import AccreditationStrip from "../components/AccreditationStrip.jsx";
 import CountUp from "../components/CountUp.jsx";
 import NewsCard from "../components/NewsCard.jsx";
 import { homeNewsCards } from "../data/newsCards.js";
+import { homePrograms } from "../data/homePrograms.js";
 
 export default function HomePage() {
   const { openVisit, openProgram, openStory } = useSchool();
@@ -109,17 +110,7 @@ export default function HomePage() {
             </div>
           </div>
         </div>
-        <svg
-          className="hero-cloud"
-          viewBox="0 0 1440 50"
-          preserveaspectratio="none"
-          aria-hidden="true"
-        >
-          <path
-            d="M0 50V28q20-28 40 0q20-21 40 0q20-28 40 0q20-21 40 0q20-28 40 0q20-21 40 0q20-28 40 0q20-21 40 0q20-28 40 0q20-21 40 0q20-28 40 0q20-21 40 0q20-28 40 0q20-21 40 0q20-28 40 0q20-21 40 0q20-28 40 0q20-21 40 0q20-28 40 0q20-21 40 0q20-28 40 0q20-21 40 0q20-28 40 0q20-21 40 0q20-28 40 0q20-21 40 0q20-28 40 0q20-21 40 0q20-28 40 0q20-21 40 0q20-28 40 0q20-21 40 0q20-28 40 0q20-21 40 0q20-28 40 0q20-21 40 0V50Z"
-            fill="#FFFDF5"
-          ></path>
-        </svg>
+        <div className="hero-cloud" aria-hidden="true" />
       </section>
 
       <AccreditationStrip />
@@ -257,118 +248,25 @@ export default function HomePage() {
               of being exactly where they belong.
             </p>
           </div>
-          <div className="grid gap-6 md:grid-cols-3">
-            <article className="program-card">
-              <div className="relative">
-                <img
-                  className="program-photo"
-                  src="/assets/artist.jpg"
-                  alt="A toddler discovering creative play"
-                  width="400"
-                  height="245"
-                  loading="lazy"
-                />
-                <span className="photo-label left-4 top-4">
-                  Early years · Ages 2–6
-                </span>
-              </div>
-              <div className="flex flex-1 flex-col bg-honey/15 p-7">
-                <div className="mb-4 flex items-center justify-between">
-                  <h3 className="text-[31px]">Little Sprouts</h3>
-                  <svg className="h-9 w-9 text-flame" aria-hidden="true">
-                    <use href="#leaf"></use>
-                  </svg>
+          <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+            {homePrograms.map((program) => (
+              <article className="program-card" key={program.title}>
+                <div className="relative">
+                  <img className="program-photo" src={program.image} alt={program.imageAlt} width="400" height="245" loading="lazy" />
+                  <span className="photo-label left-4 top-4">{program.grades}</span>
                 </div>
-                <p className="mb-6 text-base text-navy/75">
-                  Gentle beginnings, playful discoveries, and those first
-                  wonderful friendships.
-                </p>
-                <div className="mt-auto">
-                  <button
-                    className="peek"
-                    data-program="sprouts"
-                    aria-haspopup="dialog"
-                    onClick={() => openProgram("sprouts")}
-                  >
-                    Take a little peek
-                  </button>
+                <div className={`flex flex-1 flex-col p-7 ${program.color}`}>
+                  <div className="mb-4 flex items-center justify-between gap-2">
+                    <h3 className="text-[31px]">{program.title}</h3>
+                    <svg className="h-9 w-9 text-flame" aria-hidden="true"><use href={`#${program.icon}`} /></svg>
+                  </div>
+                  <p className="mb-6 text-base text-navy/75">{program.description}</p>
+                  <div className="mt-auto">
+                    <Link className="peek" to={program.href}>View Details <span aria-hidden="true">&rarr;</span></Link>
+                  </div>
                 </div>
-              </div>
-            </article>
-            <article className="program-card">
-              <div className="relative">
-                <img
-                  className="program-photo"
-                  src="/assets/friends.jpg"
-                  alt="Young learners sharing a hands-on activity"
-                  width="400"
-                  height="245"
-                  loading="lazy"
-                />
-                <span className="photo-label left-4 top-4">
-                  Primary · Grades 1–5
-                </span>
-              </div>
-              <div className="flex flex-1 flex-col bg-flame/[.07] p-7">
-                <div className="mb-4 flex items-center justify-between">
-                  <h3 className="text-[31px]">Bright Thinkers</h3>
-                  <svg className="h-9 w-9 text-flame" aria-hidden="true">
-                    <use href="#spark"></use>
-                  </svg>
-                </div>
-                <p className="mb-6 text-base text-navy/75">
-                  Strong foundations, lively questions, and growing confidence
-                  in every new idea.
-                </p>
-                <div className="mt-auto">
-                  <button
-                    className="peek"
-                    data-program="primary"
-                    aria-haspopup="dialog"
-                    onClick={() => openProgram("primary")}
-                  >
-                    Take a little peek
-                  </button>
-                </div>
-              </div>
-            </article>
-            <article className="program-card">
-              <div className="relative">
-                <img
-                  className="program-photo"
-                  src="/assets/learning.jpg"
-                  alt="Children developing skills through shared learning"
-                  width="400"
-                  height="245"
-                  loading="lazy"
-                />
-                <span className="photo-label left-4 top-4">
-                  Secondary · Grades 6–10
-                </span>
-              </div>
-              <div className="flex flex-1 flex-col bg-mist p-7">
-                <div className="mb-4 flex items-center justify-between">
-                  <h3 className="text-[31px]">Future Makers</h3>
-                  <svg className="h-9 w-9 text-flame" aria-hidden="true">
-                    <use href="#book"></use>
-                  </svg>
-                </div>
-                <p className="mb-6 text-base text-navy/75">
-                  Deeper thinking, purposeful learning, and the confidence to
-                  shape their next chapter.
-                </p>
-                <div className="mt-auto">
-                  <button
-                    className="peek"
-                    data-program="secondary"
-                    aria-haspopup="dialog"
-                    onClick={() => openProgram("secondary")}
-                  >
-                    Take a little peek
-                  </button>
-                </div>
-              </div>
-            </article>
+              </article>
+            ))}
           </div>
           <p className="mt-8 text-center text-sm font-bold text-navy/65">
             Want to see the whole journey?{" "}

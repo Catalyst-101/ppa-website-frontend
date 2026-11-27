@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { useSchool } from "../context/SchoolContext.jsx";
 import { routes } from "../data/routes.js";
+import { contactLinks } from "../data/contactLinks.js";
+import ContactIcon from "./ContactIcon.jsx";
 function Navigation({ onNavigate }) {
   const { pathname } = useLocation();
   return routes.map((route) => (
@@ -50,9 +52,16 @@ export default function Header() {
   }, [menuOpen]);
   return (
     <>
-      <div className="announcement">
-        <span>SMALL BEGINNINGS. EXTRAORDINARY POSSIBILITIES.</span>
-        <Link to="/admissions.html">Their next chapter starts here</Link>
+      <div className="contact-bar">
+        <div className="wrap contact-bar-inner">
+          <div className="contact-bar-details">
+            <a href={contactLinks.phoneHref} aria-label={`Call ${contactLinks.phone}`}><ContactIcon name="phone" /> <span>{contactLinks.phone}</span></a>
+            <a href={contactLinks.emailHref} aria-label={`Email ${contactLinks.email}`}><ContactIcon name="email" /> <span>{contactLinks.email}</span></a>
+          </div>
+          <div className="contact-bar-socials" aria-label="Social media">
+            {contactLinks.socials.map(({ name, href }) => <a key={name} href={href} target="_blank" rel="noopener noreferrer" aria-label={`Pen & Page Academia on ${name}`}><ContactIcon name={name.toLowerCase()} /></a>)}
+          </div>
+        </div>
       </div>
       <header className="site-header">
         <div className="wrap flex h-[88px] items-center justify-between gap-5">

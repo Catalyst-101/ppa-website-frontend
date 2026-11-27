@@ -87,7 +87,7 @@ export default function Footer() {
             className="footer-word text-center text-honey"
             aria-hidden="true"
           >
-            Pen &amp; Page<span className="text-flame">.</span>
+            Pen &amp; Page Academia<span className="text-flame">.</span>
           </div>
           <div className="mt-5 flex flex-col justify-between gap-3 border-t border-paper/20 pt-5 text-xs text-paper/65 sm:flex-row">
             <p>

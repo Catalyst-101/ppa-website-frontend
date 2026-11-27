@@ -1,17 +1,24 @@
 import { useEffect, useRef, useState } from "react";
 import { useSchool } from "../context/SchoolContext.jsx";
 export default function CountUp({ value, suffix = "" }) {
+  const { motion } = useSchool();
   const ref = useRef(null),
     done = useRef(false),
     frame = useRef(0);
-  const [count, setCount] = useState(value);
-  const { motion } = useSchool();
+  const [count, setCount] = useState(() => motion ? 0 : value);
   useEffect(() => {
     if (!motion) {
+      cancelAnimationFrame(frame.current);
       setCount(value);
       return;
     }
-    if (done.current || !("IntersectionObserver" in window)) return;
+    if (done.current) return;
+    if (!("IntersectionObserver" in window)) {
+      setCount(value);
+      done.current = true;
+      return;
+    }
+    setCount(0);
     const observer = new IntersectionObserver(
       (entries) => {
         if (!entries[0].isIntersecting) return;
@@ -25,7 +32,7 @@ export default function CountUp({ value, suffix = "" }) {
         }
         frame.current = requestAnimationFrame(tick);
       },
-      { threshold: 0.6 },
+      { threshold: 0.25 },
     );
     observer.observe(ref.current);
     return () => {

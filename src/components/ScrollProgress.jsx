@@ -1,9 +1,12 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { useSchool } from "../context/SchoolContext.jsx";
+import { contactLinks } from "../data/contactLinks.js";
+import ContactIcon from "./ContactIcon.jsx";
 export default function ScrollProgress() {
   const [progress, setProgress] = useState(0),
     [visible, setVisible] = useState(false);
+  const scrollingToTop = useRef(false);
   const { motion } = useSchool();
   const { pathname } = useLocation();
   useEffect(() => {
@@ -11,7 +14,8 @@ export default function ScrollProgress() {
     const update = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
       setProgress(max > 0 ? Math.min(window.scrollY / max, 1) : 0);
-      setVisible(window.scrollY >= 650);
+      if (window.scrollY <= 1) scrollingToTop.current = false;
+      setVisible(window.scrollY >= 650 || scrollingToTop.current);
       frame = 0;
     };
     const onScroll = () => {
@@ -38,12 +42,16 @@ export default function ScrollProgress() {
         className="back-top"
         aria-label="Back to top"
         hidden={!visible}
-        onClick={() =>
-          window.scrollTo({ top: 0, behavior: motion ? "smooth" : "instant" })
-        }
+        onClick={() => {
+          scrollingToTop.current = true;
+          window.scrollTo({ top: 0, behavior: motion ? "smooth" : "instant" });
+        }}
       >
-        <span className="text-sm font-extrabold">Top</span>
+        <ContactIcon name="arrowUp" />
       </button>
+      <a className="whatsapp-float" href={contactLinks.whatsapp} target="_blank" rel="noopener noreferrer" aria-label="Contact Pen & Page Academia on WhatsApp">
+        <ContactIcon name="whatsapp" />
+      </a>
     </>
   );
 }

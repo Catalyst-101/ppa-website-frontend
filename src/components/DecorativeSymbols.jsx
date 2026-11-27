@@ -27,7 +27,7 @@ export default function DecorativeSymbols() {
           <symbol id="flower" viewBox="0 0 100 100">
             <path
               fill="currentColor"
-              d="M50 23C30-13 3 9 23 34-15 31-2 72 27 64 4 93 44 111 51 78 68 111 103 82 76 64 111 68 111 27 77 33 96 3 62-11 50 23Z"
+              d="M50 22C43 3 27 4 27 22 12 10 1 21 18 36 0 37 1 56 20 58 7 73 19 89 35 76 37 97 56 100 60 79 75 93 91 81 80 64 99 62 99 43 82 38 95 21 81 8 66 22 63 5 52 3 50 22Z"
             ></path>
             <circle cx="50" cy="50" r="20" fill="#EAAA1F"></circle>
             <ellipse cx="43" cy="47" rx="2.5" ry="3.6" fill="#0C2151"></ellipse>
