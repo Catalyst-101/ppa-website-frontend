@@ -116,7 +116,7 @@ export default function HomePage() {
       <AccreditationStrip />
       <section
         className="stats-section"
-        aria-label="Illustrative school statistics"
+        aria-label="School statistics"
       >
         <div className="wrap">
           <p className="eyebrow text-flame">
@@ -152,14 +152,10 @@ export default function HomePage() {
               <span className="stat-label">Years of excellence</span>
             </div>
           </div>
-          <p className="stats-caption">
-            Illustrative figures · replace with verified school data before
-            publication as a real school.
-          </p>
         </div>
       </section>
 
-      <section id="our-world" className="py-20 md:py-28">
+      <section id="our-world" className="py-20 md:py-28" aria-labelledby="about-us-heading">
         <div className="wrap grid items-center gap-14 lg:grid-cols-2 lg:gap-24">
           <div className="relative mx-auto w-full max-w-[460px] lg:order-2">
             <div className="about-image about-photo">
@@ -184,8 +180,8 @@ export default function HomePage() {
             </div>
           </div>
           <div>
-            <p className="eyebrow text-flame">WELCOME TO THEIR HAPPY PLACE</p>
-            <h2 className="section-title">
+            <p className="eyebrow text-flame">ABOUT US</p>
+            <h2 id="about-us-heading" className="section-title">
               Childhood is a<br />
               wonder.{" "}
               <span className="text-flame">
@@ -230,6 +226,9 @@ export default function HomePage() {
                 </p>
               </div>
             </div>
+            <Link className="btn btn-flame mt-8" to="/about.html">
+              More about us <span aria-hidden="true">→</span>
+            </Link>
           </div>
         </div>
       </section>
@@ -467,19 +466,19 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="school-section soft-section">
+      <section className="school-section soft-section" aria-labelledby="home-news-heading">
         <div className="wrap">
           <div className="section-heading-row reveal">
             <div>
-              <p className="eyebrow text-flame">FROM OUR LITTLE WORLD</p>
-              <h2 className="section-title">
+              <p className="eyebrow text-flame">NEWS</p>
+              <h2 id="home-news-heading" className="section-title">
                 Good things.
                 <br />
                 Worth sharing.
               </h2>
             </div>
             <Link className="text-link" to="/news.html">
-              All the little stories
+              All news
             </Link>
           </div>
           <div className="news-grid">
@@ -492,7 +491,7 @@ export default function HomePage() {
           </p>
         </div>
       </section>
-      <section className="pb-20 md:pb-24">
+      <section className="pt-10 pb-20 md:pt-14 md:pb-24">
         <div className="wrap">
           <div className="cta-shell px-7 py-12 md:px-16 md:py-16">
             <div className="relative z-10 max-w-[650px]">

@@ -70,3 +70,15 @@ html:has(body[data-motion=off])::view-transition-old(root),html:has(body[data-mo
 
 /* Keep the complete school name on one line in the footer. */
 .footer-word{font-size:clamp(1.25rem,5.2vw,4.75rem);white-space:nowrap}
+
+/* Center the heading and give the smaller affiliation marks room to breathe. */
+.accreditation-section{padding:22px 0 36px;margin-bottom:24px}
+.accreditation-head{justify-content:center;margin-bottom:22px;text-align:center}
+.ticker-group{gap:30px;padding:0 20px}
+.partner-mark{min-width:165px;gap:8px}
+.partner-mark svg{width:30px;height:30px}
+.partner-mark strong{font-size:17px}
+.partner-mark small{font-size:10px}
+@media(max-width:767px){.accreditation-head h2{max-width:none;font-size:12px}.ticker-group{gap:24px;padding:0 14px}.partner-mark{min-width:145px;gap:7px}.partner-mark svg{width:28px;height:28px}.partner-mark strong{font-size:16px}.partner-mark small{font-size:9px}}
+body[data-motion=off] .ticker-group[aria-hidden=true]{display:none}
+@media(prefers-reduced-motion:reduce){.ticker-group[aria-hidden=true]{display:none}}
